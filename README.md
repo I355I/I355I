@@ -1,32 +1,17 @@
-# Hi 👋 I'm Kirill
+# Кирилл Никитин
 
-Learning to code with a focus on backend development. Currently working through a Python course.
+Разрабатываю веб-приложения на Python с упором на серверную логику, API и SQL. Интересуюсь автоматизацией бизнес-процессов и внутренними инструментами.
 
-## 💻 Skills
+## От ларька до торговой сети
 
-- 🐍 **Python** — core syntax and fundamentals
-- 🔧 **Git** — repositories, commits, branching basics
-- 🐘 **PostgreSQL** — database design and queries
-- 🌐 **HTML** — page structure and markup
+[Репозиторий проекта](https://github.com/I355I/kiosk-to-retail-chain) · [Маршрут ручной проверки](https://github.com/I355I/kiosk-to-retail-chain#маршрут-проверки) · [История разработки с Codex](https://github.com/I355I/kiosk-to-retail-chain/blob/main/docs/ai/01-разработка.md)
 
-## 🚀 Projects
+Веб-симулятор розничной сети на **Python, FastAPI, SQLite, Jinja2 и JavaScript**.
 
-> Building out my portfolio — projects will be listed here soon.
->
->
-> https://github.com/I355I/password-generator very small and simple project
+- **Серверная логика и SQL.** Закупки, продажи и вывод средств. Касса, остатки и журнал обновляются в одной транзакции.
+- **Автоматизация и отчётность.** Автозаказ по порогу остатков, корректировка партии по спросу и отчёты с фильтрами по точке и периоду.
+- **Проверка.** В README есть команды локального запуска, сценарий ручной сверки кассы и остатков, тесты на `unittest` и браузерный сценарий на Playwright.
 
+## Контакты
 
-## 📚 Currently Learning
-
-- Python
-- Git workflows
-
-## 📫 Get in Touch
-
-- Email: [maraklanworkedout@gmail.com](mailto:maraklanworkedout@gmail.com)
-- LinkedIn: [kirill-nikitin-8b5a6a430](https://www.linkedin.com/in/kirill-nikitin-8b5a6a430/)
-
----
-
-⭐ Open to small projects and collaborations to apply and grow my Python and PostgreSQL skills.
+[Email](mailto:maraklanworkedout@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kirill-nikitin-8b5a6a430/)
